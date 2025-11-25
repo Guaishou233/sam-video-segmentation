@@ -1,0 +1,9 @@
+{
+  "frame_idx": 3,
+  "masks": [
+    {
+      "obj_id": 1,
+      "mask_path": "masks/frame_00003_obj_1.png"
+    }
+  ]
+}
